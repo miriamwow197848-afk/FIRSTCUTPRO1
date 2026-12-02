@@ -1,0 +1,5 @@
+{
+  "name": "Final Dog Pro",
+  "description": "A magnetic-timeline non-linear video editor with frame-accurate compositing, cross dissolves, titles, waveforms, and procedural generators.",
+  "requestFramePermissions": []
+}

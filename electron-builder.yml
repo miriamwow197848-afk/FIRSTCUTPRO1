@@ -1,0 +1,41 @@
+appId: com.firstcutpro.studio
+productName: First Cut Pro
+copyright: Copyright © 2026 First Cut Pro
+
+directories:
+  output: release
+
+files:
+  - dist/**/*
+  - electron/**/*
+  - public/first-cut-pro-icon.png
+  - package.json
+  - node_modules/ffmpeg-static/**/*
+
+extraMetadata:
+  main: electron/main.cjs
+  author: First Cut Pro
+  description: Editor de vídeo profesional con flujo óptico GPU, línea de tiempo magnética y motor nativo FFmpeg NVENC
+
+asar: true
+asarUnpack:
+  - node_modules/ffmpeg-static/**/*
+
+win:
+  icon: public/first-cut-pro-icon.png
+  target:
+    - target: nsis
+      arch:
+        - x64
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: true
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: First Cut Pro
+  installerLanguages:
+    - es
+    - en

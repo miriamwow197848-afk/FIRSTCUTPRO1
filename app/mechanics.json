@@ -1,0 +1,324 @@
+{
+  "version": 1,
+  "values": [
+    {
+      "name": "reference_window_width",
+      "group": "layout",
+      "value": 1280,
+      "unit": "pt",
+      "source": "Contents/Resources/Workspaces/Factory 1 - Default.moduleLayout: Bounds/ScreenSize {{0, 0}, {1280, 720}}; App Version 85"
+    },
+    {
+      "name": "reference_window_height",
+      "group": "layout",
+      "value": 720,
+      "unit": "pt",
+      "source": "moduleLayout: Bounds/ScreenSize {{0, 0}, {1280, 720}}"
+    },
+    {
+      "name": "main_content_height",
+      "group": "layout",
+      "value": 705,
+      "unit": "pt",
+      "source": "moduleLayout: PEMainContainerModule containersLayout root CurrentSize {1280, 705} (window height 720 minus a 15 pt footer; showWindowFooter true)"
+    },
+    {
+      "name": "upper_deck_height",
+      "group": "layout",
+      "value": 353,
+      "unit": "pt",
+      "source": "moduleLayout: PEUpperDeckContainer CurrentSize {1280, 353}, proportion 0.5"
+    },
+    {
+      "name": "lower_deck_height",
+      "group": "layout",
+      "value": 352,
+      "unit": "pt",
+      "source": "moduleLayout: PELowerDeckContainer CurrentSize {1280, 352}, proportion 0.5"
+    },
+    {
+      "name": "browser_module_width",
+      "group": "layout",
+      "value": 573,
+      "unit": "pt",
+      "source": "moduleLayout: PEMediaEventOrganizerContainerModule Frame {{2, 31}, {573, 327}}"
+    },
+    {
+      "name": "browser_sidebar_width",
+      "group": "layout",
+      "value": 200,
+      "unit": "pt",
+      "source": "moduleLayout: PEOrganizerContentLayout sidebarUserWidth 200"
+    },
+    {
+      "name": "browser_filmlist_divider",
+      "group": "layout",
+      "value": 174,
+      "unit": "pt",
+      "source": "moduleLayout: filmlistSplitViewDividerPosition 174"
+    },
+    {
+      "name": "browser_filmstrip_audio_height",
+      "group": "layout",
+      "value": 35,
+      "unit": "pt",
+      "source": "moduleLayout: filmstripViewContents audioHeight 35 (organizer); 0.0 in the filmstrip controller"
+    },
+    {
+      "name": "viewer_module_width",
+      "group": "layout",
+      "value": 539,
+      "unit": "pt",
+      "source": "moduleLayout: PEMainDisplayArea CurrentSize {539, 353}; PEDisplayAreaMode 4 (single viewer)"
+    },
+    {
+      "name": "inspector_module_width",
+      "group": "layout",
+      "value": 403,
+      "unit": "pt",
+      "source": "moduleLayout: PEInspectorColorSwapModule CurrentSize {403, 353}, userResizableOnly true, active module PEMainInspectorContainer"
+    },
+    {
+      "name": "editor_container_inset",
+      "group": "layout",
+      "value": 2,
+      "unit": "pt",
+      "source": "moduleLayout: PEMainEditorContainer Frame {{2, 2}, {1278, 319}} inside PELowerDeckContainer"
+    },
+    {
+      "name": "upper_deck_split_proportion",
+      "group": "layout",
+      "value": 0.5,
+      "unit": "ratio",
+      "source": "moduleLayout: PEMediaEventOrganizerContainerModule and PEMainDisplayArea both proportion 0.5, orientation 1 (horizontal)"
+    },
+    {
+      "name": "command_count",
+      "group": "shortcuts",
+      "value": 385,
+      "unit": "commands",
+      "source": "Contents/Resources/en.lproj/Default.commandset parsed with plistlib: 385 top-level command keys"
+    },
+    {
+      "name": "key_zoom_default",
+      "group": "timeline",
+      "value": 46,
+      "unit": "px/s",
+      "estimated": true,
+      "source": "chosen in app/src/app.rs EditorApp::new (zoom: 46.0)"
+    },
+    {
+      "name": "zoom_range",
+      "group": "timeline",
+      "value": "4-400",
+      "unit": "px/s",
+      "estimated": true,
+      "source": "app/src/timeline.rs zoom clamp(4.0, 400.0) on wheel and fit"
+    },
+    {
+      "name": "ruler_height",
+      "group": "timeline",
+      "value": 22,
+      "unit": "pt",
+      "estimated": true,
+      "source": "app/src/timeline.rs RULER_H"
+    },
+    {
+      "name": "connected_lane_height",
+      "group": "timeline",
+      "value": 44,
+      "unit": "pt",
+      "estimated": true,
+      "source": "app/src/timeline.rs ABOVE_H (two connected lanes above the spine)"
+    },
+    {
+      "name": "primary_lane_height",
+      "group": "timeline",
+      "value": 64,
+      "unit": "pt",
+      "estimated": true,
+      "source": "app/src/timeline.rs PRIMARY_H"
+    },
+    {
+      "name": "audio_lane_height",
+      "group": "timeline",
+      "value": 46,
+      "unit": "pt",
+      "estimated": true,
+      "source": "app/src/timeline.rs AUDIO_H"
+    },
+    {
+      "name": "lane_gap",
+      "group": "timeline",
+      "value": 4,
+      "unit": "pt",
+      "estimated": true,
+      "source": "app/src/timeline.rs GAP"
+    },
+    {
+      "name": "edge_grab_tolerance",
+      "group": "timeline",
+      "value": 5,
+      "unit": "px",
+      "estimated": true,
+      "source": "app/src/timeline.rs hit_test trim edges"
+    },
+    {
+      "name": "ruler_tick_spacing",
+      "group": "timeline",
+      "value": 84,
+      "unit": "px",
+      "estimated": true,
+      "source": "app/src/timeline.rs paint: smallest labelled step at least 84 px apart"
+    },
+    {
+      "name": "browser_column_width",
+      "group": "browser",
+      "value": 520,
+      "unit": "px",
+      "estimated": true,
+      "source": "app/src/app.rs EditorApp::new (browser_width: 520.0)"
+    },
+    {
+      "name": "timeline_height_fraction",
+      "group": "layout",
+      "value": 0.49,
+      "unit": "ratio",
+      "estimated": true,
+      "source": "app/src/app.rs timeline_frac 0.49 of the window, clamped 220 pt to 72 %"
+    },
+    {
+      "name": "browser_card_size",
+      "group": "browser",
+      "value": "132x96",
+      "unit": "px",
+      "estimated": true,
+      "source": "app/src/panels.rs browser grid card size"
+    },
+    {
+      "name": "default_transition_duration",
+      "group": "edit",
+      "value": 1.0,
+      "unit": "s",
+      "source": "-[FFMediaEventProject defaultTransitionDuration] Flexo 0x5029dc: stored value, else user default, else 1.0 s at timescale 1000; -[FFAnchoredSequence defaultTransitionDurationForVideo] 0x4ab5a4 keeps 1.0 when the preference is <= 0; rebuild model.rs::DEFAULT_TRANSITION_SECONDS"
+    },
+    {
+      "name": "preview_fps",
+      "group": "media",
+      "value": 12,
+      "unit": "fps",
+      "estimated": true,
+      "source": "app/src/media.rs PREVIEW_FPS; ffmpeg frame extraction rate"
+    },
+    {
+      "name": "preview_width",
+      "group": "media",
+      "value": 640,
+      "unit": "px",
+      "estimated": true,
+      "source": "app/src/media.rs PREVIEW_W"
+    },
+    {
+      "name": "preview_frame_cache",
+      "group": "media",
+      "value": 900,
+      "unit": "frames",
+      "estimated": true,
+      "source": "app/src/media.rs MAX_PREVIEW_FRAMES"
+    },
+    {
+      "name": "audio_sample_rate",
+      "group": "media",
+      "value": 48000,
+      "unit": "Hz",
+      "estimated": true,
+      "source": "app/src/media.rs SAMPLE_RATE for synthesised tones and the exported mix"
+    },
+    {
+      "name": "screenshot_frames",
+      "group": "harness",
+      "value": 90,
+      "unit": "frames",
+      "estimated": true,
+      "source": "app/src/app.rs handle_screenshot requests the viewport screenshot at frame 90, then closes"
+    },
+    {
+      "name": "main_binary_size",
+      "group": "bundle",
+      "value": 4455728,
+      "unit": "bytes",
+      "source": "Contents/MacOS/Final Cut Pro (fat Mach-O), sha256 f5767902..."
+    },
+    {
+      "name": "timelinekit_framework_size",
+      "group": "bundle",
+      "value": 5943712,
+      "unit": "bytes",
+      "source": "Contents/Frameworks/TimelineKit.framework/Versions/A/TimelineKit, sha256 ac3e2294..."
+    },
+    {
+      "name": "minimum_transition_duration",
+      "group": "edit",
+      "value": 3,
+      "unit": "frames",
+      "source": "-[FFAnchoredSequence minimumTransitionDurationForVideo] Flexo 0x4ab750 = CMTimeMultiply(frameDuration, 3); audio 0x4ab6f4 identical; rebuild model.rs::MIN_TRANSITION_FRAMES"
+    },
+    {
+      "name": "transition_split",
+      "group": "edit",
+      "value": "half before / half after the edit point",
+      "source": "-[FFAnchoredSequence(FFCreateCommand) halfOfTransitionDuration:] Flexo 0x6811a8 = CMTimeMultiply64Divide64(duration, 1, 2); rebuild Project::add_transition_at caps a transition at 2 x the shorter neighbour",
+      "unit": "rule"
+    },
+    {
+      "name": "transition_ceiling_rule",
+      "group": "edit",
+      "value": "min(requested, 2 x shorter neighbour), floored at 3 frames",
+      "source": "-[FFMediaEventProject constrainDefaultTransitionDuration:] Flexo 0x5028b0 (compare against a half length, then floor at zero); rebuild Project::add_transition_at",
+      "unit": "rule"
+    },
+    {
+      "name": "snap_reach_formula",
+      "group": "timeline",
+      "value": "pixels / pixels-per-second, halved under a modifier flag",
+      "source": "-[FFSnappingCalculation snappingDistance] Flexo 0x6bba20 (x0.5 under a flags test) and -_snapRangeForTime: 0x6bb76c turn the pixel preference into the time range; rebuild timeline.rs::snap_t does SNAP_POINTS / zoom",
+      "unit": "px/s"
+    },
+    {
+      "name": "snap_points",
+      "group": "timeline",
+      "value": 10.0,
+      "unit": "pt",
+      "estimated": true,
+      "source": "rebuild timeline.rs::SNAP_POINTS - the formula is the original's, the number is not: the pixel default starts at 0 in Flexo __data (0x16e7f00) and is set by an image initialiser that was not located"
+    },
+    {
+      "name": "shipped_target",
+      "group": "harness",
+      "value": "x86_64-pc-windows-msvc",
+      "unit": "target",
+      "source": "app/build-windows.ps1 (cargo build --release --target x86_64-pc-windows-msvc); verified from this host with cargo check --target x86_64-pc-windows-msvc, debug and --release, 0 warnings"
+    },
+    {
+      "name": "windows_subsystem",
+      "group": "harness",
+      "value": "windows (release builds only)",
+      "unit": "flag",
+      "source": "app/src/main.rs #![cfg_attr(all(windows, not(debug_assertions)), windows_subsystem = \"windows\")]; --selftest re-attaches with kernel32!AttachConsole(ATTACH_PARENT_PROCESS)"
+    },
+    {
+      "name": "ui_font",
+      "group": "layout",
+      "value": "Segoe UI",
+      "unit": "family",
+      "source": "app/src/theme.rs install_system_font reads C:/Windows/Fonts/segoeui.ttf (then SegUIVar.ttf, segoeuib.ttf) and puts it first in the proportional family; render.rs title text uses SegUIVar.ttf then segoeui.ttf"
+    },
+    {
+      "name": "app_location_source",
+      "group": "harness",
+      "value": "std::env::current_exe() and its parent",
+      "unit": "path",
+      "source": "app/src/app.rs::app_location (shown in Help -> Where is the app? / About, with Open folder via explorer/open and Copy path); app/DONDE-ESTA-LA-APP.md records the folders; verified by the --selftest check 'app location'"
+    }
+  ]
+}
